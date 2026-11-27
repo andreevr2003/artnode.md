@@ -1,0 +1,10 @@
+artnode.md - cum pui site-ul pe host
+
+1. Deschide config.js într-un editor de text și completează contactele și prețurile.
+2. Încarcă TOATE fișierele din acest dosar în rădăcina hostingului
+   (public_html la un hosting clasic; sau trage dosarul în Netlify / Cloudflare Pages).
+3. Leagă domeniul artnode.md din setările hostingului și activează HTTPS.
+4. Fotografii pentru galerie: creează dosarul "foto" lângă index.html
+   și scrie numele lor în config.js, la "galerie".
+5. Schema de țesere (pașii .txt): artnode.md/#atelier
+   Adresa nu este protejată cu parolă.
